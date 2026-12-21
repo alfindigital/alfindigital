@@ -21,8 +21,8 @@ I build small tools that open fast: offline-first web apps for Indonesian users,
 | [wharis](https://github.com/alfindigital/wharis) | Islamic inheritance (faraidh) calculator | [wharis.web.id](https://wharis.web.id) |
 | [masjid-lokal](https://github.com/alfindigital/masjid-lokal) | Cash book for mosque treasurers. Offline-first, no login, no data server. | [demo](https://masjid-lokal.alfin-pbg.workers.dev) |
 | [qurbanq](https://github.com/alfindigital/qurbanq) | Group-purchase and savings calculator for qurban, with fiqh notes | [qurban.alfindigital.com](https://qurban.alfindigital.com) |
-| [islamcal](https://github.com/alfindigital/islamcal) | Zakat, inheritance, prayer times and the Hijri calendar in one offline PWA | |
-| [zakat-cal](https://github.com/alfindigital/zakat-cal) | Self-hosted zakat calculator | |
+| [islamcal](https://github.com/alfindigital/islamcal) | Zakat, inheritance, and hajj cost and savings calculators in one web app | |
+| [zakat-cal](https://github.com/alfindigital/zakat-cal) | Zakat calculator | [zakat.alfindigital.com](https://zakat.alfindigital.com) |
 
 #### Indonesia Stock Exchange (Lotmetrik)
 
@@ -40,9 +40,12 @@ I build small tools that open fast: offline-first web apps for Indonesian users,
 
 | Project | What it does | Try it |
 |---|---|---|
-| [fokusin](https://github.com/alfindigital/fokusin) | Pomodoro timer. Offline, no account, 154 KB of vanilla JS. | [fokusin.pages.dev](https://fokusin.pages.dev) |
+| [fokusin](https://github.com/alfindigital/fokusin) | Pomodoro timer. Offline, no account, vanilla JS with zero dependencies. | [fokusin.pages.dev](https://fokusin.pages.dev) |
 | [beres](https://github.com/alfindigital/beres) | To-do list. Type `bayar kos besok jam 9 !p1` and it becomes a task. | [beres.pages.dev](https://beres.pages.dev) |
 | [terusin](https://github.com/alfindigital/terusin) | Habit tracker that draws your streak as one unbroken bar | [terusin.pages.dev](https://terusin.pages.dev) |
+| [notaq](https://github.com/alfindigital/notaq) | Notaku: receipts and sales notes for small shops, made in the browser | [nota.alfindigital.com](https://nota.alfindigital.com) |
+| [qr-ku](https://github.com/alfindigital/qr-ku) | QR codes for WiFi, WhatsApp, links and shops | [qrku.alfindigital.com](https://qrku.alfindigital.com) |
+| [wa-link](https://github.com/alfindigital/wa-link) | WAlinkQ: WhatsApp chat links and QR codes with an opening message | [link-wa.alfindigital.com](https://link-wa.alfindigital.com) |
 | [prompt](https://github.com/alfindigital/prompt) | Local-first AI prompt library with nested categories and variables | |
 | [threads-lens](https://github.com/alfindigital/threads-lens) | Chrome side-panel extension that highlights viral Threads posts by your own engagement thresholds | |
 
@@ -50,4 +53,4 @@ I build small tools that open fast: offline-first web apps for Indonesian users,
 
 [makerheat](https://github.com/alfindigital/makerheat) shows who supplied the sell volume of a DEX token. [verdex](https://github.com/alfindigital/verdex) gives a token verdict from on-chain evidence. [ambiguitydesk](https://github.com/alfindigital/ambiguitydesk) resolves tokens that share one ticker.
 
-More small tools, such as QR codes, receipts and WhatsApp links, are in my [repositories](https://github.com/alfindigital?tab=repositories).
+More small tools are in my [repositories](https://github.com/alfindigital?tab=repositories).
